@@ -18,7 +18,8 @@ def candidateStatement : Prop := True
 
 /--
 Open topic (Literature): Alain Mabanckou (born 24 February 1966, Pointe-Noire,
-Republic of the Congo), the Congolese-French novelist, poet and essayist whotteaches at UCLA, builds his fiction on the African oral storytelling tradition,
+Republic of the Congo), the Congolese-French novelist, poet and essayist who
+teaches at UCLA, builds his fiction on the African oral storytelling tradition,
 black humour and the grotesque, and writes about Congolese urban life, the
 diaspora in France and the African condition (Verre cassé / Broken Glass 2005;
 Mémoires de porc-épic / Memoirs of a Porcupine 2006, Prix Renaudot; Black Bazar
